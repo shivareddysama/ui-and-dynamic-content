@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI and Dynamic Content</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <main class="page">
+    <section class="widget">
+
+      <header class="masthead">
+        <img src="img/shopping-basket.png" alt="Shopping basket icon" class="masthead-image">
+        <h1>BUY<br>GROCERIES</h1>
+        <p class="tagline">What do you need to buy today?</p>
+      </header>
+
+      <section class="content">
+        <h2>What do you need to buy today?</h2>
+
+        <div class="form-group">
+          <label for="itemInput" class="sr-only">Enter grocery item</label>
+          <input type="text" id="itemInput" placeholder="Enter your item here ...">
+
+          <button id="addButton" type="button">ADD TO LIST</button>
+
+          <p class="feedback"></p>
+
+          <ul id="itemList" class="shopping-list"></ul>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">IG</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">IN</a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">FB</a>
+      </footer>
+
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
